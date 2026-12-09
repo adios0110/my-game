@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "회고.md",
+                "file": "디버깅 기록.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "회고"
+              "title": "디버깅 기록"
             }
           },
           {
@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "회고.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "회고"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -202,14 +203,14 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "a97aa4854424bcb7",
+  "active": "008c36685b93b7a7",
   "lastOpenFiles": [
-    "README.md",
-    "READMEE.md",
-    "게임 기획서.md",
-    "screenshot.png",
+    "디버깅 기록.md",
     "회고.md",
-    "테스트 목록.md",
-    "디버깅 기록.md"
+    "README.md",
+    "게임 기획서.md",
+    "READMEE.md",
+    "screenshot.png",
+    "테스트 목록.md"
   ]
 }
